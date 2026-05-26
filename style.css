@@ -1,0 +1,95 @@
+/*Importing Roboto Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+#topbar{
+    background-color:#082A4A;
+    font-size:13px;
+}
+
+/*set font size for the whole body to 15px and fotn family to roboto*/
+body{
+    font-family:"roboto";
+    font-size:15px;
+}
+
+header.navlink{
+    font-size:15px;
+    padding:8px 16px;
+}
+
+h1{
+    font-size:58px;
+    font-weight:600;
+    line-height:70px;
+}
+
+p{
+    font-size:16px;
+    line-height:24px;
+}
+
+/*Intro section CSS*/
+.gradient1{
+    background:linear-gradient(to right,#5A154A,#922278);
+}
+
+
+.gradient2{
+    background:linear-gradient(to right,#A13172,#C33E8B);
+}
+
+.gradient3{
+    background:linear-gradient(to right,#E73056,#E95038);
+}
+
+.gradient4{
+    background:linear-gradient(to right,#F28A19,#F9B107);
+}
+
+.gradient5{
+    background:linear-gradient(to right,#77AC43,#94CA5F);
+}
+
+.gradient6{
+    background:linear-gradient(to right,#235683,#048FA3);
+}
+
+.gradient7{
+    background:linear-gradient(to right,#48B2BC,#95D0D3);
+}
+
+.gradient8{
+    background:linear-gradient(to right,#279A96,#2EAEA9);
+}
+
+#services h3{
+    font-size:20px;
+    font-weight:500;
+    line-height:24px;
+    margin-top:26px;
+    margin-bottom:8px;
+    margin-left:30px;
+    margin-right:59px;
+}
+
+#services p{
+    font-size:15px;
+    font-weight:400;
+    line-height:24px;
+    margin-left:30px;
+    margin-right:45px;
+    margin-bottom:30px;
+}
+
+
+#services img{
+    margin-top:31px;
+    margin-left:30px;
+    margin-right:183px;
+}
+
+h2{
+    font-size:38px;
+    font-weight:bold;
+    line-height:50px;
+}
